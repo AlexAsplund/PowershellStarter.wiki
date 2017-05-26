@@ -9,7 +9,7 @@ It also redirects output and errors to eventlog and terminates itself if the scr
 Link to Github
 I have tested it on Windows Server 2012 and Windows 10.
  
-Tutorial
+# Tutorial
 
 Start with downloading the current compile (link above) or compile it yourself and put it some place good.
 
